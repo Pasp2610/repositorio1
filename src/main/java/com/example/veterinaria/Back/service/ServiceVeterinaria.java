@@ -27,7 +27,7 @@ public class ServiceVeterinaria {
     }
 
     public Mascota updateMascota(long id, Mascota mascotaNueva) {
-        Mascota mascota = repositoryVeterinaria.findById(id)
+        Mascota mascota = repositoryVeterinaria.findById(idup)
                 .orElseThrow(() -> new IllegalArgumentException("Mascota no encontrada"));
 
         mascota.setNombre(mascotaNueva.getNombre());
