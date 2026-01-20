@@ -16,7 +16,7 @@ public class Mascota {
 
     private String nombre;
 
-    protected Mascota() {
+    public Mascota() {
     }
 
     public Mascota(long idMascota, String nombre) {
