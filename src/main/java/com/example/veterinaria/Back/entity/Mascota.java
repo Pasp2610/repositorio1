@@ -13,7 +13,7 @@ public class Mascota {
     @Id
 
     private  long idMascota;
-
+    @Column( nullable = false,length = 10)
     private String nombre;
 
     public Mascota() {
